@@ -1,0 +1,23 @@
+# 数据集（由 导出YOLO.ps1 生成，体积大，可重新导出）
+yolo_3cls/
+datasets/
+*.zip
+
+# 训练产物（可重新训练）
+runs/
+*.pt
+*.onnx
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 系统文件
+Thumbs.db
+desktop.ini

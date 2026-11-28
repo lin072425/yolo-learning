@@ -1,0 +1,7 @@
+train: images/train
+val: images/val
+nc: 3
+names:
+  0: '顶部缺陷（渣孔 砂眼）'
+  1: '侧面缺陷（缩松 砂眼）'
+  2: '砂眼特别大'

@@ -1,0 +1,10 @@
+# 训练环境（v3 作业 5557900 所在集群镜像）
+ultralytics==8.4.0
+torch>=2.1
+torchvision>=0.16
+
+# 说明：
+# 1. 本地重测时用过 ultralytics 8.4.142，同一份 best.pt 的 mAP50 会差 1~2 个点
+#    （见 docs 与组会汇报 P10 的口径说明）。复现对比实验时请锁 8.4.0。
+# 2. yolo26n.pt 不在此文件中，它由 ultralytics 在首次训练时按模型名自动下载，
+#    也可从 ultralytics 官方 release 页面手动获取后放到工作目录。
